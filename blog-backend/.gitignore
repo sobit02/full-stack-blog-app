@@ -1,0 +1,6 @@
+# Keep local secrets, installed packages, and runtime logs out of version control.
+node_modules/
+.env
+.env.*
+!.env
+*.log
